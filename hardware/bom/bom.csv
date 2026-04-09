@@ -1,0 +1,31 @@
+Category,Part,Specification,Qty,Material / Notes
+Screws,Socket head cap screw,M3×25,2,Stainless steel — top handle reinforcement
+Screws,Socket head cap screw,M3×45,5,Stainless steel — main plate reinforcement
+Screws,Socket head cap screw,M3×55,2,Stainless steel — flange screw fixing / ball plunger seat
+Screws,Hex flat head screw,M5×8,4,Stainless steel — handle crossbar fixing / ball plunger nut seat
+Screws,Socket head cap screw,M6×14,8,Stainless steel — main plate to extrusion profile
+Screws,Set screw (grub),M6×20 (M5 hex key),1,Stainless steel — handle fixing and spring shaft pivot
+Screws,Socket head cap screw,M8×16,2,Stainless steel — shaft fixing screws
+Screws,Set screw (grub),M8×40 (M6 hex key),1,Stainless steel — handle rotation axis
+Screws,Hex head screw,M8×60/80/120,1,Stainless steel — handle connecting shaft (select length per build)
+Screws,Live screw (spring bolt),M8×150,1,Stainless steel — spring fixed shaft (pairs with M6 set screw)
+Screws,Ball plunger screw,M10×20,2,Stainless steel — click detent positioning (highlighted — critical fit)
+Nuts,Thin nut,M3×2.4,20,Steel — M3 fastener pairs / sensor bracket structure
+Nuts,Hex nut,M5×4,1,Steel — handle shaft nut (pairs with M6 set screw)
+Nuts,Extended cylindrical nut,M5-8×15,2,Stainless steel — pairs with M5×8 screw for handle plate
+Nuts,Hex nut,M6×5,1,Steel — handle rotation shaft (pairs with M8 set screw)
+Nuts,T-nut (aluminum profile),M6×8×15.5,8,Aluminum — for 20/30/40 extrusion profile slot (pairs with M5×8)
+Nuts,Hex nut,M8×6,3,Steel — M8×150 spring shaft and handle tightening
+Nuts,Nylon spacer,M8-14×5,4,Nylon — position limiting between handle shaft and bearings
+Nuts,Bronze bushing (custom),M8-20×30,1,Graphite self-lubricating bronze — requires M10 center hole drill; matches M10×17.3 flange nut
+Nuts,Flange nut,M10×17.3,2,Steel — clamping nut for ball plunger (critical fit — highlighted)
+Bearings,Flange bearing,F688 (M8 bore),4,Steel — handle rotation structure; reduces friction
+Bearings,Bronze bushing,M8-10×12,2,Graphite self-lubricating bronze — sliding protection for spring bolt shaft
+Springs,Mold spring,M18×30,2,Steel — yellow; return force for handle
+Sensor,Hall effect sensor,SS49E (linear analog),1,3-pin; replaces original reed switch — connect to ESP32 GPIO 9
+Magnet,Neodymium magnet,M6×10,1,Mounted on handle crossbar; actuates SS49E sensor
+Sensor mount,Sensor bracket,Custom (3D printed),1,PLA or PETG — holds SS49E at correct position and air gap
+Electronics,Microcontroller,ESP32-S3 DevKit-C1,1,USB native HID + CDC; 3.3V out for sensor
+Electronics,Bypass capacitor,100 nF ceramic,1,Optional; place near SS49E VCC/GND to reduce ADC noise
+Profile,Aluminum extrusion profile,20×40 / 30×30 / 40×40,–,Customer sourced; select based on mounting requirements
+Printed parts,Brackets / covers,PLA or PETG,–,Per assembly; optional acrylic for enclosure panels
